@@ -1,6 +1,8 @@
 Amazon FBA Fulfillment Centers List
 ============
 
+Maintained by [Przemek Peron](https://github.com/przemekperon).
+
 This package provides localization data of all amazon FBA fulfillment centers across the world. There's a simple PSR4 php library and
  also a JSON formatted list which you can use in any other programming language.
  
